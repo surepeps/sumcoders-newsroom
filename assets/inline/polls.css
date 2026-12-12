@@ -1,0 +1,1 @@
+.fna-pollq{border:1px solid var(--fa-line);border-radius:8px;padding:12px 14px;margin:0 0 12px}.fna-pollq__opt{display:flex;gap:8px;align-items:center;margin:0 0 6px}.fna-pollq__opt input[type=text]{flex:1}.fna-pollq [data-quiz]{display:none}.is-quiz .fna-pollq [data-quiz]{display:revert}

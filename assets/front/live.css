@@ -1,0 +1,35 @@
+/* Sumcoders Newsroom live coverage extras: scoreboard / tally, key events, update kinds and media. */
+.fn-live-board{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 20px;margin:0 0 20px;padding:16px 20px;border:1px solid var(--fn-line);border-radius:var(--fn-radius);background:var(--fn-soft);font-family:var(--fn-sans)}
+.fn-live-board--score .fn-live-board__team{flex:1 1 0;font:700 18px/1.2 var(--fn-head);min-width:0}
+.fn-live-board--score .fn-live-board__team:first-child{text-align:right}
+.fn-live-board__score{display:flex;align-items:center;gap:8px;font:800 34px/1 var(--fn-sans);font-variant-numeric:tabular-nums}
+.fn-live-board__score i{font-style:normal;color:var(--fn-muted);font-weight:400}
+.fn-live-board__status{flex-basis:100%;text-align:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--fn-accent)}
+.fn-live-board--tally{display:block}
+.fn-live-board__title{margin:0 0 10px;font:700 16px/1.3 var(--fn-head)}
+.fn-live-board__bars{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.fn-live-board__bars li{display:grid;grid-template-columns:minmax(80px,160px) 1fr auto;gap:10px;align-items:center;font-size:14px}
+.fn-live-board__name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fn-live-board__bar{height:12px;background:var(--fn-line);border-radius:6px;overflow:hidden}
+.fn-live-board__bar i{display:block;height:100%;background:var(--fn-accent);border-radius:6px;transition:width .6s ease}
+.fn-live-board__votes{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+.fn-live-board__votes small{font-weight:400;color:var(--fn-muted);margin-left:4px}
+.fn-live-board__rep,.fn-live-board__upd{margin:10px 0 0;font-size:12px;color:var(--fn-muted)}
+.fn-live-board__upd{margin-top:2px}
+.fn-live__keys{margin:0 0 20px;padding:14px 18px;border-left:3px solid var(--fn-accent);background:var(--fn-soft);border-radius:0 var(--fn-radius) var(--fn-radius) 0}
+.fn-live__keys h3{margin:0 0 8px;font:700 13px/1.2 var(--fn-sans);letter-spacing:.06em;text-transform:uppercase}
+.fn-live__keys ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.fn-live__keys a{color:inherit;text-decoration:none;font-size:14px;line-height:1.4}
+.fn-live__keys a:hover{text-decoration:underline}
+.fn-live__keys time{font-weight:700;font-variant-numeric:tabular-nums;margin-right:4px;color:var(--fn-muted)}
+.fn-live__kind{display:inline-flex;align-items:center;gap:6px;margin:0 0 6px!important;padding:2px 8px;border-radius:999px;font:700 11px/1.6 var(--fn-sans);letter-spacing:.05em;text-transform:uppercase;background:var(--fn-soft);color:var(--fn-ink)}
+.fn-live__kind--alert{background:var(--fn-accent);color:#fff}
+.fn-live__kind--score,.fn-live__kind--result{background:var(--fn-ink);color:var(--fn-paper)}
+.fn-live__item--alert{border-left:3px solid var(--fn-accent);padding-left:12px}
+.fn-live__quote{margin:0;padding-left:16px;border-left:3px solid var(--fn-line);font:italic 400 19px/1.5 var(--fn-serif)}
+.fn-live__media{margin:12px 0 0}
+.fn-live__media img{width:100%;height:auto;border-radius:var(--fn-radius)}
+.fn-live__media figcaption{font-size:13px;color:var(--fn-muted);margin-top:6px}
+.fn-live__media iframe{max-width:100%}
+html.fn-dark .fn-live-board,html.fn-dark .fn-live__keys,html.fn-dark .fn-live__kind{background:rgba(255,255,255,.06)}
+@media (max-width:600px){.fn-live-board__score{font-size:28px}.fn-live-board--score .fn-live-board__team{font-size:15px}.fn-live-board__bars li{grid-template-columns:90px 1fr auto}}

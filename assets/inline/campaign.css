@@ -1,0 +1,1 @@
+.fna-camp-list li{display:flex;gap:8px;align-items:center}.fna-camp-list li span{flex:1}.fna-camp-results{list-style:none;margin:0;padding:0}.fna-camp-results li button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--fa-line);padding:6px 4px;cursor:pointer;color:inherit}.fna-camp-results li button:hover{background:var(--fa-chip)}

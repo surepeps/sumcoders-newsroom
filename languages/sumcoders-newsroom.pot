@@ -1,0 +1,1459 @@
+# Copyright (C) 2026
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: sumcoders-newsroom\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-06 11:11+0000\n"
+"X-Domain: sumcoders-newsroom\n"
+
+#: includes/class-live.php:49 includes/class-live.php:53 includes/class-navigation.php:113 includes/class-push.php:336
+msgid "Breaking news"
+msgstr ""
+
+#: includes/class-live.php:50
+msgid "Every story we have flagged as breaking, newest first."
+msgstr ""
+
+#: includes/class-live.php:266 includes/class-trust.php:57
+msgid "Update"
+msgstr ""
+
+#: includes/class-live.php:267
+msgid "Key event"
+msgstr ""
+
+#: includes/class-live.php:268
+msgid "Goal / score"
+msgstr ""
+
+#: includes/class-live.php:269
+msgid "Result"
+msgstr ""
+
+#: includes/class-live.php:270
+msgid "Alert"
+msgstr ""
+
+#: includes/class-live.php:271
+msgid "Quote"
+msgstr ""
+
+#: includes/class-live.php:290
+msgid "Watch the video"
+msgstr ""
+
+#: includes/class-live.php:316
+msgid "Score"
+msgstr ""
+
+#. translators: 1: units reporting, 2: total units, 3: unit name e.g. states
+#. translators: 1: reporting, 2: total, 3: unit
+#: includes/class-live.php:344 includes/class-datawidgets.php:697
+msgid "%1$s of %2$s %3$s reporting"
+msgstr ""
+
+#: includes/class-live.php:344 includes/class-datawidgets.php:697
+msgid "units"
+msgstr ""
+
+#. translators: %s: time
+#. translators: %s: date and time
+#: includes/class-live.php:348 includes/class-datawidgets.php:702 templates/markets-page.php:36
+msgid "Updated %s"
+msgstr ""
+
+#: includes/class-live.php:361 includes/class-live.php:361
+msgid "Key events"
+msgstr ""
+
+#: includes/class-live.php:375
+msgid "You cannot change this live story."
+msgstr ""
+
+#: includes/class-live.php:524
+msgid "You cannot post to this live story."
+msgstr ""
+
+#: includes/class-live.php:548 includes/class-live.php:560 includes/class-live.php:583 includes/class-newsletter.php:204 includes/class-newsletter.php:225 includes/class-ecopy.php:717 includes/class-ecopy.php:781 includes/class-digest.php:416
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-live.php:573
+msgid "Only reviewers can verify updates."
+msgstr ""
+
+#: includes/class-markets.php:178
+msgid "The chart fills in as daily values are recorded."
+msgstr ""
+
+#: includes/class-markets.php:273 templates/market-reports-archive.php:18 templates/markets-page.php:30
+msgid "Markets"
+msgstr ""
+
+#: includes/class-markets.php:295
+msgid "Market"
+msgstr ""
+
+#: includes/class-markets.php:295
+msgid "Price"
+msgstr ""
+
+#: includes/class-markets.php:295
+msgid "Change"
+msgstr ""
+
+#: includes/class-markets.php:295
+msgid "30 days"
+msgstr ""
+
+#: includes/class-markets.php:295
+msgid "Range"
+msgstr ""
+
+#: includes/class-markets.php:318
+msgid "Top gainers"
+msgstr ""
+
+#: includes/class-markets.php:318
+msgid "Top losers"
+msgstr ""
+
+#: includes/class-markets.php:332
+msgid "Currency converter"
+msgstr ""
+
+#: includes/class-markets.php:332
+msgid "Amount"
+msgstr ""
+
+#: includes/class-markets.php:332
+msgid "Rate"
+msgstr ""
+
+#: includes/class-markets.php:336
+msgid "Direction"
+msgstr ""
+
+#: includes/class-markets.php:336
+msgid "Amount × rate"
+msgstr ""
+
+#: includes/class-markets.php:336
+msgid "Amount ÷ rate"
+msgstr ""
+
+#: includes/class-markets.php:336
+msgid "Indicative only, from the rates on this page."
+msgstr ""
+
+#: includes/class-markets.php:355
+msgid "Bullish"
+msgstr ""
+
+#: includes/class-markets.php:356
+msgid "Bearish"
+msgstr ""
+
+#: includes/class-markets.php:357
+msgid "Mixed"
+msgstr ""
+
+#: includes/class-markets.php:358
+msgid "Steady"
+msgstr ""
+
+#: includes/class-markets.php:436
+msgid "Key figures"
+msgstr ""
+
+#: includes/class-moderation.php:76 includes/class-contribute.php:96
+msgid "Leave this empty"
+msgstr ""
+
+#. translators: %d: characters
+#: includes/class-moderation.php:103
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr ""
+
+#: includes/class-moderation.php:103
+msgid "Comment not sent"
+msgstr ""
+
+#: includes/class-moderation.php:156
+msgid "Report"
+msgstr ""
+
+#: includes/class-moderation.php:171
+msgid "Report this comment to the moderators?"
+msgstr ""
+
+#: includes/class-moderation.php:172
+msgid "Reported — thank you."
+msgstr ""
+
+#: includes/class-moderation.php:173
+msgid "Could not send the report. Please try again later."
+msgstr ""
+
+#: includes/class-moderation.php:197
+msgid "Too many reports from your connection. Please try again later."
+msgstr ""
+
+#. translators: 1: commenter, 2: story
+#: includes/class-moderation.php:227 includes/class-moderation.php:267 includes/class-media.php:281 includes/class-searchlog.php:177 includes/class-sitepages.php:249 includes/class-sitepages.php:570 includes/class-engage.php:532 includes/class-contribute.php:236
+msgid "You do not have permission to change this."
+msgstr ""
+
+#: includes/class-briefs.php:99
+msgid "What happened"
+msgstr ""
+
+#: includes/class-briefs.php:100
+msgid "Why it matters"
+msgstr ""
+
+#: includes/class-briefs.php:101
+msgid "What’s next"
+msgstr ""
+
+#: includes/class-briefs.php:249 includes/class-briefs.php:303 includes/class-reader.php:48 includes/class-reader.php:70 templates/brief-single.php:44 templates/hub.php:22
+msgid "Listen"
+msgstr ""
+
+#: includes/class-briefs.php:250 includes/class-reader.php:51 includes/class-reader.php:71
+msgid "Stop"
+msgstr ""
+
+#: includes/class-briefs.php:251
+msgid "Link copied"
+msgstr ""
+
+#: includes/class-briefs.php:252
+msgid "Close"
+msgstr ""
+
+#: includes/class-briefs.php:253
+msgid "Next brief"
+msgstr ""
+
+#: includes/class-briefs.php:254
+msgid "Previous brief"
+msgstr ""
+
+#: includes/class-briefs.php:255 templates/brief-single.php:47
+msgid "Read the full story"
+msgstr ""
+
+#. translators: %d: number of briefs
+#: includes/class-briefs.php:257
+msgid "%d new since your last visit"
+msgstr ""
+
+#: includes/class-briefs.php:267
+msgid "Today"
+msgstr ""
+
+#: includes/class-briefs.php:270
+msgid "Yesterday"
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-briefs.php:286
+msgid "%d s read"
+msgstr ""
+
+#: includes/class-briefs.php:286
+msgid "New"
+msgstr ""
+
+#: includes/class-briefs.php:303 templates/brief-single.php:45
+msgid "Share"
+msgstr ""
+
+#: includes/class-briefs.php:305
+msgid "Full story"
+msgstr ""
+
+#: includes/class-briefs.php:324 templates/briefs-archive.php:43
+msgid "Swipe through"
+msgstr ""
+
+#: includes/class-briefs.php:324 templates/briefs-archive.php:44
+msgid "Listen to all"
+msgstr ""
+
+#: includes/class-newsletter.php:165
+msgid "Back to the homepage"
+msgstr ""
+
+#: includes/class-ecopy.php:263
+msgid "More news"
+msgstr ""
+
+#. translators: %s: author names
+#: includes/class-ecopy.php:420
+msgid "By %s"
+msgstr ""
+
+#. translators: %d: number of stories
+#: includes/class-ecopy.php:557
+msgid "%d story inside"
+msgid_plural "%d stories inside"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: edition date
+#: includes/class-ecopy.php:600 includes/class-hubs.php:520
+msgid "Edition of %s"
+msgstr ""
+
+#: includes/class-ecopy.php:737
+msgid "E-copy"
+msgstr ""
+
+#. translators: %d: page number
+#: includes/class-ecopy-press.php:160 includes/class-navigation.php:128
+msgid "Page %d"
+msgstr ""
+
+#. translators: %s: section name
+#: includes/class-ecopy-press.php:195
+msgid "%s (continued)"
+msgstr ""
+
+#: includes/class-ecopy-press.php:293
+msgid "Continue reading:"
+msgstr ""
+
+#: includes/class-ecopy-press.php:293
+msgid "Online:"
+msgstr ""
+
+#. translators: %s: edition number
+#: includes/class-ecopy-press.php:455
+msgid "No. %s"
+msgstr ""
+
+#. translators: %d: page number
+#: includes/class-ecopy-press.php:495
+msgid "Full story, page %d"
+msgstr ""
+
+#: includes/class-ecopy-press.php:532 includes/class-ecopy-press.php:533
+msgid "Inside"
+msgstr ""
+
+#: includes/class-trust.php:42
+msgid "True"
+msgstr ""
+
+#: includes/class-trust.php:43
+msgid "Mostly true"
+msgstr ""
+
+#: includes/class-trust.php:44
+msgid "Half true"
+msgstr ""
+
+#: includes/class-trust.php:45
+msgid "Misleading"
+msgstr ""
+
+#: includes/class-trust.php:46
+msgid "False"
+msgstr ""
+
+#: includes/class-trust.php:47
+msgid "Unproven"
+msgstr ""
+
+#: includes/class-trust.php:48
+msgid "Satire"
+msgstr ""
+
+#: includes/class-trust.php:56
+msgid "Correction"
+msgstr ""
+
+#: includes/class-trust.php:58
+msgid "Clarification"
+msgstr ""
+
+#: includes/class-trust.php:309
+msgid "Fact-check:"
+msgstr ""
+
+#: includes/class-trust.php:318
+msgid "Fact-check"
+msgstr ""
+
+#: includes/class-trust.php:319
+msgid "Claim"
+msgstr ""
+
+#: includes/class-trust.php:324
+msgid "Source"
+msgstr ""
+
+#: includes/class-trust.php:326
+msgid "Verdict"
+msgstr ""
+
+#: includes/class-trust.php:335
+msgid "Corrections and updates"
+msgstr ""
+
+#. translators: %s: email link
+#: includes/class-trust.php:365 templates/corrections.php:27
+msgid "Spotted an error? Tell us at %s."
+msgstr ""
+
+#: includes/class-trust.php:368
+msgid "All corrections"
+msgstr ""
+
+#: includes/class-trust.php:465 includes/class-trust.php:472 templates/corrections.php:19
+msgid "Corrections"
+msgstr ""
+
+#: includes/class-trust.php:495
+msgid "No corrections have been published."
+msgstr ""
+
+#: includes/class-trust.php:513
+msgid "Pages"
+msgstr ""
+
+#: includes/class-trust.php:515
+msgid "← Newer"
+msgstr ""
+
+#. translators: 1: page, 2: pages
+#: includes/class-trust.php:518
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: includes/class-trust.php:520
+msgid "Older →"
+msgstr ""
+
+#: includes/class-digest.php:544 includes/class-digest.php:581
+msgid "Campaign not found."
+msgstr ""
+
+#: includes/class-datawidgets.php:293
+msgid "Naira exchange rates"
+msgstr ""
+
+#. translators: 1: source, 2: date
+#: includes/class-datawidgets.php:319
+msgid "Official: %1$s, %2$s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-datawidgets.php:323
+msgid "Parallel market: entered by our desk, %s"
+msgstr ""
+
+#: includes/class-datawidgets.php:328
+msgid "Currency"
+msgstr ""
+
+#: includes/class-datawidgets.php:328
+msgid "Official"
+msgstr ""
+
+#: includes/class-datawidgets.php:328
+msgid "Parallel (desk)"
+msgstr ""
+
+#: includes/class-datawidgets.php:342
+msgid "Fuel prices"
+msgstr ""
+
+#: includes/class-datawidgets.php:352
+msgid "Place"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-datawidgets.php:367
+msgid "Prices as of %s"
+msgstr ""
+
+#. translators: %s: source
+#: includes/class-datawidgets.php:371
+msgid "Source: %s"
+msgstr ""
+
+#: includes/class-datawidgets.php:378
+msgid "Petrol ₦/l"
+msgstr ""
+
+#: includes/class-datawidgets.php:379
+msgid "Diesel ₦/l"
+msgstr ""
+
+#: includes/class-datawidgets.php:380
+msgid "Kerosene ₦/l"
+msgstr ""
+
+#: includes/class-datawidgets.php:381
+msgid "Gas ₦/kg"
+msgstr ""
+
+#: includes/class-datawidgets.php:444
+msgid "Clear"
+msgstr ""
+
+#: includes/class-datawidgets.php:447
+msgid "Mainly clear"
+msgstr ""
+
+#: includes/class-datawidgets.php:447
+msgid "Partly cloudy"
+msgstr ""
+
+#: includes/class-datawidgets.php:450
+msgid "Overcast"
+msgstr ""
+
+#: includes/class-datawidgets.php:453
+msgid "Fog or haze"
+msgstr ""
+
+#: includes/class-datawidgets.php:456
+msgid "Drizzle"
+msgstr ""
+
+#: includes/class-datawidgets.php:459
+msgid "Rain"
+msgstr ""
+
+#: includes/class-datawidgets.php:462
+msgid "Snow"
+msgstr ""
+
+#: includes/class-datawidgets.php:465
+msgid "Showers"
+msgstr ""
+
+#: includes/class-datawidgets.php:468
+msgid "Thunderstorms"
+msgstr ""
+
+#: includes/class-datawidgets.php:470
+msgid "Cloudy"
+msgstr ""
+
+#: includes/class-datawidgets.php:474
+msgid "Weather"
+msgstr ""
+
+#. translators: 1: high, 2: low
+#: includes/class-datawidgets.php:490
+msgid "H %1$s° L %2$s°"
+msgstr ""
+
+#. translators: %d: percent
+#: includes/class-datawidgets.php:494
+msgid "Rain %d%%"
+msgstr ""
+
+#. translators: %s: time
+#: includes/class-datawidgets.php:501
+msgid "Open-Meteo, updated %s"
+msgstr ""
+
+#: includes/class-datawidgets.php:602 templates/markets-page.php:39
+msgid "Live"
+msgstr ""
+
+#: includes/class-datawidgets.php:604
+msgid "HT"
+msgstr ""
+
+#: includes/class-datawidgets.php:607
+msgid "FT"
+msgstr ""
+
+#: includes/class-datawidgets.php:609
+msgid "Postponed"
+msgstr ""
+
+#: includes/class-datawidgets.php:611
+msgid "Suspended"
+msgstr ""
+
+#: includes/class-datawidgets.php:613
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-datawidgets.php:621
+msgid "Football"
+msgstr ""
+
+#. translators: %s: time
+#: includes/class-datawidgets.php:648
+msgid "Data: football-data.org, updated %s"
+msgstr ""
+
+#: includes/class-datawidgets.php:665
+msgid "Team"
+msgstr ""
+
+#: includes/class-datawidgets.php:665
+msgid "Played"
+msgstr ""
+
+#: includes/class-datawidgets.php:665
+msgid "Goal difference"
+msgstr ""
+
+#: includes/class-datawidgets.php:665
+msgid "Pts"
+msgstr ""
+
+#: includes/class-datawidgets.php:666
+msgid "Data: football-data.org"
+msgstr ""
+
+#: includes/class-datawidgets.php:691
+msgid "Winner"
+msgstr ""
+
+#: includes/class-datawidgets.php:699
+msgid "Final result"
+msgstr ""
+
+#: includes/class-datawidgets.php:699
+msgid "Counting in progress"
+msgstr ""
+
+#: includes/class-abtest.php:416
+msgid "Unknown headline."
+msgstr ""
+
+#: includes/class-reader.php:49
+msgid "Pause"
+msgstr ""
+
+#: includes/class-reader.php:50
+msgid "Resume"
+msgstr ""
+
+#: includes/class-reader.php:52 includes/class-reader.php:72
+msgid "Reading speed"
+msgstr ""
+
+#: includes/class-reader.php:79
+msgid "Text size"
+msgstr ""
+
+#: includes/class-reader.php:80 includes/class-reader.php:80
+msgid "Smaller text"
+msgstr ""
+
+#: includes/class-reader.php:81 includes/class-reader.php:81
+msgid "Larger text"
+msgstr ""
+
+#: includes/class-reader.php:98
+msgid "Follow the channel"
+msgstr ""
+
+#: includes/class-reader.php:99
+msgid "Send this story on WhatsApp"
+msgstr ""
+
+#: includes/class-hubs.php:181 templates/epaper-archive.php:20 templates/epaper-single.php:24
+msgid "E-paper"
+msgstr ""
+
+#: includes/class-hubs.php:224
+msgid "Audio"
+msgstr ""
+
+#: includes/class-hubs.php:419
+msgid "This edition is not available."
+msgstr ""
+
+#: includes/class-navigation.php:63
+msgid "Home"
+msgstr ""
+
+#: includes/class-navigation.php:93
+msgid "Author"
+msgstr ""
+
+#. translators: %s: search words
+#: includes/class-navigation.php:96
+msgid "Search results for “%s”"
+msgstr ""
+
+#: includes/class-navigation.php:115
+msgid "Page not found"
+msgstr ""
+
+#: includes/class-navigation.php:118
+msgid "Latest"
+msgstr ""
+
+#: includes/class-navigation.php:185
+msgid "Breadcrumb"
+msgstr ""
+
+#: includes/class-navigation.php:245
+msgid "More stories"
+msgstr ""
+
+#: includes/class-navigation.php:251
+msgid "Previous story"
+msgstr ""
+
+#: includes/class-navigation.php:251
+msgid "Next story"
+msgstr ""
+
+#: includes/class-searchlog.php:142 includes/class-searchlog.php:142
+msgid "Popular searches"
+msgstr ""
+
+#: includes/class-searchlog.php:157
+msgid "You do not have permission to do this."
+msgstr ""
+
+#. translators: %s: count
+#: includes/class-workflow.php:64
+msgid "Archived <span class=\"count\">(%s)</span>"
+msgid_plural "Archived <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-sitepages.php:132
+msgid "Thank you — your message has reached the newsroom. If you asked for a reply, we will write back by email."
+msgstr ""
+
+#: includes/class-sitepages.php:133
+msgid "You have sent several messages in the last hour. Please try again later."
+msgstr ""
+
+#: includes/class-sitepages.php:134
+msgid "Please fill in your name, a valid email address and a message of at least a few words."
+msgstr ""
+
+#: includes/class-sitepages.php:135
+msgid "The form timed out. Please send your message again."
+msgstr ""
+
+#: includes/class-sitepages.php:147 includes/class-contribute.php:100
+msgid "Your name"
+msgstr ""
+
+#: includes/class-sitepages.php:148 includes/class-sitepages.php:387
+msgid "Email address"
+msgstr ""
+
+#: includes/class-sitepages.php:149
+msgid "What is it about?"
+msgstr ""
+
+#: includes/class-sitepages.php:151
+msgid "General enquiry"
+msgstr ""
+
+#: includes/class-sitepages.php:152
+msgid "News tip"
+msgstr ""
+
+#: includes/class-sitepages.php:153
+msgid "Correction request"
+msgstr ""
+
+#: includes/class-sitepages.php:154
+msgid "Advertising"
+msgstr ""
+
+#: includes/class-sitepages.php:160
+msgid "Message"
+msgstr ""
+
+#: includes/class-sitepages.php:165
+msgid "Send message"
+msgstr ""
+
+#: includes/class-sitepages.php:358
+msgid "No stories here yet."
+msgstr ""
+
+#: includes/class-sitepages.php:387 includes/class-paywall.php:123 includes/class-account.php:71 templates/epaper-single.php:42
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-sitepages.php:407
+msgid "Starter text from Sumcoders Newsroom — edit this page to describe your own publication."
+msgstr ""
+
+#: includes/class-sitepages.php:420
+msgid "Template — review these terms with a lawyer before relying on them."
+msgstr ""
+
+#: includes/class-sync.php:590
+msgid "Only administrators manage connected sites."
+msgstr ""
+
+#: includes/class-staff.php:98
+msgid "This is a demo profile from the Sumcoders Newsroom Demo Manager and cannot log in."
+msgstr ""
+
+#: includes/class-staff.php:101
+msgid "This account is suspended. Contact the newsroom administrator."
+msgstr ""
+
+#: includes/class-staff.php:189
+msgid "You cannot create staff accounts."
+msgstr ""
+
+#: includes/class-staff.php:231
+msgid "You cannot edit this account."
+msgstr ""
+
+#: includes/class-engage.php:287
+msgid "This poll is not open for votes."
+msgstr ""
+
+#: includes/class-engage.php:295
+msgid "Too many votes from your connection. Please try again later."
+msgstr ""
+
+#: includes/class-engage.php:378
+msgid "Vote"
+msgstr ""
+
+#: includes/class-engage.php:379
+msgid "votes"
+msgstr ""
+
+#: includes/class-engage.php:380
+msgid "Thanks — your vote has been counted."
+msgstr ""
+
+#: includes/class-engage.php:381
+msgid "You have already voted."
+msgstr ""
+
+#: includes/class-engage.php:382
+msgid "This poll has closed."
+msgstr ""
+
+#: includes/class-engage.php:383
+msgid "This poll opens soon."
+msgstr ""
+
+#: includes/class-engage.php:384
+msgid "Results will be shown when the poll closes."
+msgstr ""
+
+#: includes/class-engage.php:385
+msgid "Correct!"
+msgstr ""
+
+#: includes/class-engage.php:386
+msgid "Not quite."
+msgstr ""
+
+#: includes/class-engage.php:387
+msgid "Next question"
+msgstr ""
+
+#: includes/class-engage.php:388
+msgid "See my score"
+msgstr ""
+
+#. translators: 1: score, 2: number of questions
+#: includes/class-engage.php:390
+msgid "You scored %1$s out of %2$s."
+msgstr ""
+
+#: includes/class-engage.php:391
+msgid "Share your score"
+msgstr ""
+
+#. translators: 1: score, 2: total, 3: quiz title
+#: includes/class-engage.php:393
+msgid "I scored %1$s/%2$s on “%3$s”. Can you beat me?"
+msgstr ""
+
+#: includes/class-engage.php:394 includes/class-pwa.php:222
+msgid "Try again"
+msgstr ""
+
+#: includes/class-engage.php:395 includes/class-contribute.php:74
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-engage.php:396
+msgid "Question"
+msgstr ""
+
+#: includes/class-engage.php:409
+msgid "Quiz"
+msgstr ""
+
+#: includes/class-engage.php:409
+msgid "Poll"
+msgstr ""
+
+#: includes/class-engage.php:409
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-engage.php:409
+msgid "Turn on JavaScript to take part."
+msgstr ""
+
+#: includes/class-contribute.php:68
+msgid "Thank you — your story has reached the newsroom. An editor will read it and contact you if we want to publish it."
+msgstr ""
+
+#: includes/class-contribute.php:69
+msgid "Please fill in your name, a valid email, a headline, the story and tick the consent box."
+msgstr ""
+
+#: includes/class-contribute.php:70
+msgid "The story is too short. Please write at least 50 words."
+msgstr ""
+
+#: includes/class-contribute.php:71
+msgid "The picture could not be used. Send a JPEG, PNG or WebP image under 5 MB."
+msgstr ""
+
+#: includes/class-contribute.php:72
+msgid "You have sent several stories in the last hour. Please try again later."
+msgstr ""
+
+#: includes/class-contribute.php:73
+msgid "The form expired. Please send it again."
+msgstr ""
+
+#: includes/class-contribute.php:84
+msgid "Please sign in to send a story."
+msgstr ""
+
+#: includes/class-contribute.php:84 includes/class-account.php:89 templates/epaper-single.php:44
+msgid "Sign in"
+msgstr ""
+
+#: includes/class-contribute.php:100
+msgid "Email"
+msgstr ""
+
+#: includes/class-contribute.php:100
+msgid "Phone (optional)"
+msgstr ""
+
+#: includes/class-contribute.php:101
+msgid "Headline"
+msgstr ""
+
+#: includes/class-contribute.php:102
+msgid "Your story"
+msgstr ""
+
+#: includes/class-contribute.php:102
+msgid "Who, what, where, when — and how you know. Leave a blank line between paragraphs."
+msgstr ""
+
+#: includes/class-contribute.php:103
+msgid "Section"
+msgstr ""
+
+#: includes/class-contribute.php:103
+msgid "— Choose —"
+msgstr ""
+
+#: includes/class-contribute.php:105
+msgid "Where did it happen?"
+msgstr ""
+
+#: includes/class-contribute.php:105
+msgid "— Optional —"
+msgstr ""
+
+#: includes/class-contribute.php:108
+msgid "A picture (optional: JPEG, PNG or WebP, up to 5 MB)"
+msgstr ""
+
+#: includes/class-contribute.php:110
+msgid "Send to the newsroom"
+msgstr ""
+
+#. translators: 1: name, 2: headline, 3: publication
+#: includes/class-contribute.php:210
+msgid "We received your story: %s"
+msgstr ""
+
+#: includes/class-contribute.php:210
+msgid "Hello %1$s,\n\nThank you for sending “%2$s” to %3$s. An editor will read it. If we would like to publish it, we will contact you first — we may edit it for length, clarity and accuracy.\n\nPlease do not reply with the same story again.\n\n— The %3$s newsroom"
+msgstr ""
+
+#: includes/class-contribute.php:312
+msgid "In partnership with"
+msgstr ""
+
+#: includes/class-ads.php:608
+msgid "You cannot manage ads."
+msgstr ""
+
+#: includes/class-editions.php:320
+msgid "Read this story in another language"
+msgstr ""
+
+#: includes/class-editions.php:328
+msgid "Editions"
+msgstr ""
+
+#: includes/class-paywall.php:119
+msgid "Already a subscriber? Sign in"
+msgstr ""
+
+#: includes/class-paywall.php:120
+msgid "Subscription required"
+msgstr ""
+
+#: includes/class-pwa.php:216
+msgid "Offline"
+msgstr ""
+
+#: includes/class-pwa.php:220
+msgid "You are offline"
+msgstr ""
+
+#: includes/class-pwa.php:223
+msgid "Saved stories"
+msgstr ""
+
+#: includes/class-pwa.php:224 includes/class-pwa.php:265
+msgid "Nothing saved yet. Use “Save for offline” on any story."
+msgstr ""
+
+#: includes/class-pwa.php:258
+msgid "Install app"
+msgstr ""
+
+#: includes/class-pwa.php:259
+msgid "Not now"
+msgstr ""
+
+#: includes/class-pwa.php:260 includes/class-pwa.php:277
+msgid "Save for offline"
+msgstr ""
+
+#: includes/class-pwa.php:261
+msgid "Saved for offline"
+msgstr ""
+
+#: includes/class-pwa.php:262
+msgid "Saving…"
+msgstr ""
+
+#: includes/class-pwa.php:263
+msgid "Remove"
+msgstr ""
+
+#: includes/class-pwa.php:264
+msgid "Could not save this story."
+msgstr ""
+
+#: includes/class-pwa.php:266
+msgid "Saved"
+msgstr ""
+
+#: includes/class-push.php:290 includes/class-push.php:317
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: includes/class-push.php:298
+msgid "This browser subscription is not valid."
+msgstr ""
+
+#: includes/class-push.php:330
+msgid "Alerts"
+msgstr ""
+
+#: includes/class-push.php:330
+msgid "Get alerts"
+msgstr ""
+
+#: includes/class-push.php:331
+msgid "News alerts"
+msgstr ""
+
+#: includes/class-push.php:332
+msgid "Get news alerts"
+msgstr ""
+
+#: includes/class-push.php:333 includes/class-push.php:356
+msgid "We will notify you when big stories break. Choose what you want:"
+msgstr ""
+
+#: includes/class-push.php:334
+msgid "Alert topics"
+msgstr ""
+
+#: includes/class-push.php:336
+msgid "Your city"
+msgstr ""
+
+#: includes/class-push.php:336
+msgid "Business & markets"
+msgstr ""
+
+#: includes/class-push.php:339 includes/class-push.php:360
+msgid "Turn on alerts"
+msgstr ""
+
+#: includes/class-push.php:339
+msgid "Turn off"
+msgstr ""
+
+#: includes/class-push.php:355
+msgid "Alerts are on. You can change topics or turn them off here."
+msgstr ""
+
+#: includes/class-push.php:357
+msgid "Notifications are blocked for this site in your browser settings."
+msgstr ""
+
+#: includes/class-push.php:358
+msgid "Alerts could not be turned on. Please try again."
+msgstr ""
+
+#: includes/class-push.php:359
+msgid "Save topics"
+msgstr ""
+
+#: includes/class-push.php:361
+msgid "Saved."
+msgstr ""
+
+#: includes/class-account.php:58
+msgid "You are unsubscribed from every list."
+msgstr ""
+
+#: includes/class-account.php:58
+msgid "Your preferences are saved."
+msgstr ""
+
+#: includes/class-account.php:63
+msgid "Your account"
+msgstr ""
+
+#: includes/class-account.php:66
+msgid "Newsroom staff can read every premium story."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-account.php:69
+msgid "Premium access until %s."
+msgstr ""
+
+#: includes/class-account.php:71
+msgid "Your premium access has ended."
+msgstr ""
+
+#: includes/class-account.php:71
+msgid "You do not have premium access."
+msgstr ""
+
+#: includes/class-account.php:76
+msgid "Orders & billing"
+msgstr ""
+
+#: includes/class-account.php:78
+msgid "Change password"
+msgstr ""
+
+#: includes/class-account.php:79
+msgid "Log out"
+msgstr ""
+
+#: includes/class-account.php:87
+msgid "This preferences link is no longer valid."
+msgstr ""
+
+#: includes/class-account.php:91
+msgid "Forgotten your password?"
+msgstr ""
+
+#: includes/class-account.php:100
+msgid "Newsletters"
+msgstr ""
+
+#: includes/class-account.php:102
+msgid "Your subscription is waiting for confirmation — check your inbox for our email."
+msgstr ""
+
+#. translators: %s: email
+#: includes/class-account.php:106
+msgid "Emails go to %s."
+msgstr ""
+
+#: includes/class-account.php:106
+msgid "Lists"
+msgstr ""
+
+#: includes/class-account.php:110
+msgid "Save preferences"
+msgstr ""
+
+#: includes/class-account.php:112
+msgid "Unsubscribe from everything"
+msgstr ""
+
+#: includes/class-account.php:120
+msgid "This form has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/admin/class-pages-compose.php:390
+msgid "You cannot edit this story."
+msgstr ""
+
+#: includes/admin/class-admin.php:268
+msgid "You do not have access to this page, or its module is switched off."
+msgstr ""
+
+#: includes/admin/class-admin.php:639
+msgid "Unknown form."
+msgstr ""
+
+#: templates/market-reports-archive.php:19 templates/markets-page.php:101
+msgid "Market reports"
+msgstr ""
+
+#: templates/market-reports-archive.php:20
+msgid "Daily analysis of currencies, stocks, commodities and rates."
+msgstr ""
+
+#: templates/market-reports-archive.php:28
+msgid "Filter by outlook"
+msgstr ""
+
+#: templates/market-reports-archive.php:29 templates/briefs-archive.php:55
+msgid "All"
+msgstr ""
+
+#: templates/market-reports-archive.php:42
+msgid "← Newer reports"
+msgstr ""
+
+#: templates/market-reports-archive.php:42
+msgid "Older reports →"
+msgstr ""
+
+#: templates/market-reports-archive.php:44
+msgid "No market reports yet."
+msgstr ""
+
+#: templates/market-report-single.php:26
+msgid "Market report"
+msgstr ""
+
+#: templates/market-report-single.php:42
+msgid "Key takeaways"
+msgstr ""
+
+#: templates/market-report-single.php:51
+msgid "This report is for information only and is not investment advice."
+msgstr ""
+
+#: templates/market-report-single.php:56
+msgid "Markets now"
+msgstr ""
+
+#: templates/market-report-single.php:56
+msgid "All markets"
+msgstr ""
+
+#: templates/market-report-single.php:62
+msgid "More reports"
+msgstr ""
+
+#: templates/markets-page.php:31
+msgid "Markets today"
+msgstr ""
+
+#: templates/markets-page.php:43
+msgid "Market ticker"
+msgstr ""
+
+#: templates/markets-page.php:60
+msgid "Market data will appear here soon."
+msgstr ""
+
+#: templates/markets-page.php:79
+msgid "Select a row to see its chart."
+msgstr ""
+
+#: templates/markets-page.php:87
+msgid "City now"
+msgstr ""
+
+#: templates/markets-page.php:101
+msgid "All reports"
+msgstr ""
+
+#: templates/markets-page.php:111
+msgid "Figures are for information only and may be delayed. They are not investment advice."
+msgstr ""
+
+#: templates/brief-single.php:23
+msgid "60-second brief"
+msgstr ""
+
+#. translators: %d: seconds
+#: templates/brief-single.php:28
+msgid "%d-second read"
+msgstr ""
+
+#: templates/brief-single.php:50 templates/brief-single.php:61
+msgid "More briefs"
+msgstr ""
+
+#: templates/brief-single.php:52
+msgid "Newer"
+msgstr ""
+
+#: templates/brief-single.php:55
+msgid "Older"
+msgstr ""
+
+#: templates/brief-single.php:69
+msgid "All briefs"
+msgstr ""
+
+#: templates/briefs-archive.php:31
+msgid "60-second briefs"
+msgstr ""
+
+#: templates/briefs-archive.php:32
+msgid "Today in 60 seconds"
+msgstr ""
+
+#: templates/briefs-archive.php:32
+msgid "The latest in 60 seconds"
+msgstr ""
+
+#. translators: 1: number of briefs, 2: minutes
+#: templates/briefs-archive.php:37
+msgid "%1$d brief, catch up in %2$d min"
+msgid_plural "%1$d briefs, catch up in %2$d min"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/briefs-archive.php:51
+msgid "No briefs yet. Check back soon."
+msgstr ""
+
+#: templates/briefs-archive.php:54
+msgid "Filter by section"
+msgstr ""
+
+#: templates/briefs-archive.php:81
+msgid "← Newer briefs"
+msgstr ""
+
+#: templates/briefs-archive.php:82
+msgid "Older briefs →"
+msgstr ""
+
+#: templates/epaper-archive.php:19
+msgid "Print edition"
+msgstr ""
+
+#: templates/epaper-archive.php:21
+msgid "Every page of the printed paper, as it appeared on the day."
+msgstr ""
+
+#: templates/epaper-archive.php:24
+msgid "Jump to"
+msgstr ""
+
+#: templates/epaper-archive.php:26
+msgid "Latest editions"
+msgstr ""
+
+#: templates/epaper-archive.php:31
+msgid "Go"
+msgstr ""
+
+#: templates/epaper-archive.php:56
+msgid "Subscribers"
+msgstr ""
+
+#: templates/epaper-archive.php:72
+msgid "No editions here yet"
+msgstr ""
+
+#: templates/corrections.php:18
+msgid "Standards"
+msgstr ""
+
+#: templates/epaper-single.php:31
+msgid "This edition’s file is not available."
+msgstr ""
+
+#: templates/epaper-single.php:40
+msgid "This edition is for subscribers"
+msgstr ""
+
+#: templates/epaper-single.php:41
+msgid "Subscribe to read every page of the paper, or sign in if you already have a subscription."
+msgstr ""
+
+#: templates/epaper-single.php:50
+msgid "Open full screen"
+msgstr ""
+
+#: templates/epaper-single.php:51
+msgid "Download PDF"
+msgstr ""
+
+#: templates/epaper-single.php:54
+msgid "Your browser cannot show the PDF here."
+msgstr ""
+
+#: templates/epaper-single.php:54
+msgid "Download it instead."
+msgstr ""
+
+#: templates/epaper-single.php:57
+msgid "Other editions"
+msgstr ""
+
+#: templates/hub.php:22
+msgid "Watch"
+msgstr ""
+
+#: templates/hub.php:30
+msgid "Podcast RSS feed"
+msgstr ""
+
+#: templates/hub.php:30
+msgid "Copy feed link for your app"
+msgstr ""
+
+#: templates/hub.php:95
+msgid "No audio yet"
+msgstr ""
+
+#: templates/hub.php:95
+msgid "No videos yet"
+msgstr ""
+
+#: templates/hub.php:96
+msgid "Check back soon."
+msgstr ""
+

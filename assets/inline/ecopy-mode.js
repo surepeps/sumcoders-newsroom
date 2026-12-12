@@ -1,0 +1,1 @@
+(function(){var f=document.querySelector("form[data-ecopy]");if(!f)return;function s(){var m=(f.querySelector("input[name=\"ec[mode]\"]:checked")||{}).value||"auto";f.querySelectorAll("[data-ecopy-mode]").forEach(function(d){d.hidden=d.getAttribute("data-ecopy-mode")!==m;});}f.addEventListener("change",s);s();})();

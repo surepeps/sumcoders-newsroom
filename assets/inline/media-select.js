@@ -1,0 +1,1 @@
+document.addEventListener('change',function(e){if(e.target.matches('[data-fna-media-all]')){document.querySelectorAll('.fna-media-form input[name="sel[]"]:not(:disabled)').forEach(function(c){c.checked=e.target.checked;});}});

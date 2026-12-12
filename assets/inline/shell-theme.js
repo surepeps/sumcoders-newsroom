@@ -1,0 +1,1 @@
+(function(){try{var d=localStorage.getItem("fna-theme"),c=localStorage.getItem("fna-collapsed");var r=document.getElementById("fna");if(!r)return;if(d==="dark"||(!d&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches))r.classList.add("fna-dark");if(c==="1"||r.getAttribute("data-collapsed")==="1")r.classList.add("is-collapsed")}catch(e){}})();

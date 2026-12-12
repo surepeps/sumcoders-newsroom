@@ -1,0 +1,4 @@
+/* Sumcoders Newsroom — picture credits */
+.fn-media-credit{display:inline-block;font:500 12px/1.4 var(--fn-sans);color:var(--fn-muted);letter-spacing:.01em}
+figcaption .fn-media-credit,.wp-caption-text .fn-media-credit,.fn-lhero__cap .fn-media-credit{margin-left:4px}
+.fn-lhero--feature .fn-lhero__cap .fn-media-credit{color:inherit;opacity:.85}

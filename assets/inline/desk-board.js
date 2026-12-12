@@ -1,0 +1,1 @@
+(function(){var s=document.querySelector("[data-fn-board-mode]");if(!s)return;s.addEventListener("change",function(){document.querySelectorAll("[data-fn-board]").forEach(function(f){f.hidden=f.getAttribute("data-fn-board")!==s.value;});});})();

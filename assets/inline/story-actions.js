@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var a=e.target.closest('[data-fn-reason],[data-fn-confirm]');if(!a)return;if(a.dataset.fnConfirm){if(!confirm(a.dataset.fnConfirm))e.preventDefault();return;}e.preventDefault();var r=prompt(a.dataset.fnReason);if(r&&r.trim())location.href=a.href+'&note='+encodeURIComponent(r.trim());});

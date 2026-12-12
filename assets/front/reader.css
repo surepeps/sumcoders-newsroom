@@ -1,0 +1,18 @@
+/* Sumcoders Newsroom reader tools: listen, text size, WhatsApp channel box. */
+.fn-reader{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 8px 0 0}
+.fn-reader-listen,.fn-reader-size{display:inline-flex;align-items:center;gap:4px}
+.fn-reader-btn{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:6px 12px;border:1px solid var(--fn-line);border-radius:999px;background:transparent;color:var(--fn-ink);font:600 13px/1 var(--fn-sans);cursor:pointer}
+.fn-reader-btn:hover{border-color:var(--fn-ink)}
+.fn-reader-listen.is-playing [data-fn-listen-play]{background:var(--fn-accent);border-color:var(--fn-accent);color:#fff}
+.fn-reader-size .fn-reader-btn{padding:6px 10px;font-family:var(--fn-serif)}
+.fn-reader-speed select{min-height:34px;padding:4px 8px;border:1px solid var(--fn-line);border-radius:999px;background:var(--fn-paper);color:var(--fn-ink);font:600 13px/1 var(--fn-sans)}
+.fn-lhero__text .fn-reader-btn,.fn-lhero__text .fn-pwa-save{color:inherit;border-color:currentColor}
+
+.fn-reader-wa{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;margin:32px 0;padding:18px 20px;border:1px solid var(--fn-line);border-left:4px solid #25d366;border-radius:var(--fn-radius);background:var(--fn-soft)}
+.fn-reader-wa__icon{grid-row:span 2;color:#25d366}
+.fn-reader-wa__text{margin:0;font:600 16px/1.4 var(--fn-sans);color:var(--fn-ink)}
+.fn-reader-wa__btns{display:flex;flex-wrap:wrap;gap:8px}
+.fn-reader-wa__btns .fn-btn{min-height:36px;padding:6px 14px;font-size:13px}
+.fn-reader-wa__follow.fn-btn--accent{background:#128c4a;border-color:#128c4a}
+@media (max-width:560px){.fn-reader-wa{grid-template-columns:1fr}.fn-reader-wa__icon{grid-row:auto}}
+@media print{.fn-reader,.fn-reader-wa{display:none!important}}
